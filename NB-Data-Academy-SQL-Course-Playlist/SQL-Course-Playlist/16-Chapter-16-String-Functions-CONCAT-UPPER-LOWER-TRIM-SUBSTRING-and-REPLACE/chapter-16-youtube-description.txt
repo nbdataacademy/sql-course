@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 16 focuses on String Functions: CONCAT, UPPER, LOWER, TRIM, SUBSTRING & REPLACE.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Row-level functions transform 1 row → 1 value without collapsing row counts
+- TRIM() strips invisible spaces that silently break exact WHERE matches and joins
+- SUBSTRING() in SQL is 1-indexed; pair CHARINDEX() for dynamic delimiter slicing
+- Nest functions inside-out cleanly: TRIM runs first, then UPPER wraps the result
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:03 Core Concept & Mental Model
+03:35 Step-by-Step Syntax & Execution
+05:16 Row-by-Row Visual Trace
+06:46 Engine Internals & Edge Cases
+08:02 Real-World Business Workflow
+09:20 Common Mistakes & Best Practices
+10:39 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT id,
+  UPPER(TRIM(REPLACE(raw_name, '-', ' '))) AS clean_name,
+  LEFT(sku, 4) AS dept,
+  SUBSTRING(sku, 6, 3) AS item_num
+FROM Contacts;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

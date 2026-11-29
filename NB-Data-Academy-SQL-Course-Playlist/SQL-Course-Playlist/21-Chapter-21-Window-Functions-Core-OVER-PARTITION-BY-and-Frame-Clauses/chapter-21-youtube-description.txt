@@ -1,0 +1,39 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 21 focuses on Window Functions Core: OVER(), PARTITION BY & Frame Clauses.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Window functions calculate across related rows while preserving every original row
+- PARTITION BY splits data into independent calculation buckets like mini GROUP BYs
+- Adding ORDER BY inside OVER defaults the frame to RANGE UNBOUNDED PRECEDING
+- Use ROWS BETWEEN for exact physical row sliding frames like 7-day moving averages
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:08 Core Concept & Mental Model
+03:42 Step-by-Step Syntax & Execution
+05:32 Row-by-Row Visual Trace
+07:09 Engine Internals & Edge Cases
+08:24 Real-World Business Workflow
+09:49 Common Mistakes & Best Practices
+11:07 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT order_id, category, sales,
+  SUM(sales) OVER (PARTITION BY category) AS cat_total,
+  SUM(sales) OVER (
+    PARTITION BY category ORDER BY order_date
+    ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+  ) AS cat_running_total
+FROM Orders;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

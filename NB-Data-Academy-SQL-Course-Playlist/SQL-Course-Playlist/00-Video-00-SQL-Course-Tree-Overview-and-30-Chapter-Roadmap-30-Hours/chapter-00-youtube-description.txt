@@ -1,0 +1,40 @@
+Welcome to NB Data Academy. In this Complete Beginner SQL Course playlist, we cover 30 complete chapters from zero prior knowledge to production-ready implementation.
+In this Playlist Overview video, we walk through the full course roadmap and every module and topic covered step by step.
+
+What you will learn in this overview:
+- 30 complete chapters organized from absolute zero to production
+- Stage 1 (#1 Introduction & #2 Query Data (SELECT)): Chapters 1–6
+- Stage 2 (#3 DDL & DML Mastery & #4 Filtering Data): Chapters 7–11
+- Stage 3 (#5 Combining Data): Chapters 12–15
+- Stage 4 (#6 Row-Level Functions & #7 Aggregations & Window Functions): Chapters 16–23
+
+Chapters:
+00:00 Playlist Overview & Complete 30-Chapter Roadmap
+01:04 Stage 1: #1 Introduction & #2 Query Data (SELECT) (Chapters 1–6)
+02:38 Stage 2: #3 DDL & DML Mastery & #4 Filtering Data (Chapters 7–11)
+03:59 Stage 3: #5 Combining Data (Chapters 12–15)
+04:57 Stage 4: #6 Row-Level Functions & #7 Aggregations & Window Functions (Chapters 16–23)
+06:50 Stage 5: #8 Advanced SQL Techniques & #9 Performance & AI With SQL & #10 End-to-End SQL Projects (Chapters 24–30)
+08:55 How Every Chapter Is Structured (Theory + Practice)
+09:37 Playlist Roadmap Recap & Starting Chapter 1
+
+Complete 30-Chapter Roadmap:
+- #1 Introduction (Ch 01–02): What Is SQL, Databases & Career Paths, SQL Environment Setup & Loading Practice Databases
+- #2 Query Data (SELECT) (Ch 03–06): SELECT, FROM & Aliases: Reading Your First Tables, WHERE & ORDER BY: Filtering and Sorting Results, GROUP BY, HAVING, DISTINCT & TOP / LIMIT, SQL Coding Order vs. Execution Order + Practice Lab
+- #3 DDL & DML Mastery (Ch 07–09): DDL Data Types, CREATE TABLE & Constraints, ALTER, DROP, TRUNCATE vs. DELETE: Evolving & Cleaning Tables, DML Mastery: INSERT, UPDATE, DELETE & Safe Transactions
+- #4 Filtering Data (Ch 10–11): Comparison & Logical Operators, Range, List & Pattern Filters
+- #5 Combining Data (Ch 12–15): Keys, Relationships, INNER JOIN & LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN & Anti Joins, CROSS JOIN, SELF JOIN & Multi-Table Joins, SET Operators
+- #6 Row-Level Functions (Ch 16–19): String Functions: CONCAT, UPPER, LOWER, TRIM, SUBSTRING & REPLACE, Numeric, Date/Time Functions & Safe Type Conversion, NULL Mastery: Three-Valued Logic, IS NULL, COALESCE & NULLIF, CASE WHEN Statements: Conditional Columns, Buckets & Flags
+- #7 Aggregations & Window Functions (Ch 20–23): Aggregate Functions: COUNT, SUM, AVG, MIN, MAX & NULL Rules, Window Functions Core: OVER, Window Aggregates & Ranking, Window Value Functions
+- #8 Advanced SQL Techniques (Ch 24–26): Subqueries: Scalar, Multi-Row, FROM Derived Tables & EXISTS, Common Table Expressions, Views, CTAS, Temp Tables, Stored Procedures & Triggers
+- #9 Performance & AI With SQL (Ch 27–28): Storage Pages, Indexes, Execution Plans, Partitions & SARGable Tuning, AI & SQL Workflow: Prompting, Debugging, Translating & Tuning
+- #10 End-to-End SQL Projects (Ch 29–30): E2E Data Warehouse Project: Bronze, Silver & Gold Star Schema, E2E Exploratory & Advanced Analytics Project + Portfolio Capstone
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

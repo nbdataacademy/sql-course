@@ -1,0 +1,36 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 4 focuses on WHERE & ORDER BY: Filtering and Sorting Results.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- WHERE filters individual table rows before any sorting or grouping occurs
+- ORDER BY ASC sorts A→Z / 0→9 (default); DESC sorts Z→A / highest first
+- Multi-column ORDER BY resolves ties cleanly left-to-right
+- Check how your SQL engine places NULLs when sorting ascending vs. descending
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:02 Core Concept & Mental Model
+03:32 Step-by-Step Syntax & Execution
+05:12 Row-by-Row Visual Trace
+06:45 Engine Internals & Edge Cases
+08:01 Real-World Business Workflow
+09:17 Common Mistakes & Best Practices
+10:29 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT name, country, score
+FROM Customers
+WHERE score BETWEEN 500 AND 999999
+ORDER BY score DESC, name ASC;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

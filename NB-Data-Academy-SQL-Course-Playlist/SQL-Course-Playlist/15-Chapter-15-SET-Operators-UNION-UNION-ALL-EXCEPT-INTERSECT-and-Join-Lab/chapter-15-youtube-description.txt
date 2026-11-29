@@ -1,0 +1,36 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 15 focuses on SET Operators (UNION, UNION ALL, EXCEPT, INTERSECT) & Join Lab.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Joins combine columns horizontally by key; SET operators stack rows vertically
+- SET operators require matching column counts and compatible data types
+- UNION ALL is faster than UNION because it skips duplicate-removal sorting
+- INTERSECT finds common rows; EXCEPT finds differences between two result sets
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:04 Core Concept & Mental Model
+03:48 Step-by-Step Syntax & Execution
+05:35 Row-by-Row Visual Trace
+07:15 Engine Internals & Edge Cases
+08:31 Real-World Business Workflow
+09:55 Common Mistakes & Best Practices
+11:13 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT order_id, cust_name FROM Orders_2024
+UNION ALL
+SELECT order_id, cust_name FROM Orders_2025;
+-- EXCEPT returns rows in 2024 missing from 2025;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

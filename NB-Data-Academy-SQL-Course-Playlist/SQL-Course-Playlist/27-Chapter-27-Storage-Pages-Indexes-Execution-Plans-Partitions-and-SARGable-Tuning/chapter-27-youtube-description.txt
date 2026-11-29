@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 27 focuses on Storage Pages, Indexes, Execution Plans, Partitions & SARGable Tuning.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Databases read data in 8KB pages; fewer pages read equals exponentially faster SQL
+- Clustered indexes sort rows physically; Non-Clustered + INCLUDE avoid Key Lookups
+- Table Partitioning lets queries skip irrelevant years via partition pruning
+- Never wrap indexed filter columns in functions or leading % wildcards
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:12 Core Concept & Mental Model
+03:48 Step-by-Step Syntax & Execution
+05:39 Row-by-Row Visual Trace
+07:15 Engine Internals & Edge Cases
+08:32 Real-World Business Workflow
+10:00 Common Mistakes & Best Practices
+11:19 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+CREATE NONCLUSTERED INDEX IX_Orders_Date
+ON Orders (order_date)
+INCLUDE (cust_id, sales); -- Eliminates Key Lookup!
+SELECT cust_id, sales FROM Orders
+WHERE order_date BETWEEN '2025-01-01' AND '2099-12-31' AND order_date  '2026-01-01';
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

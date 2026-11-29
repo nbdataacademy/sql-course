@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 26 focuses on Views, CTAS, Temp Tables, Stored Procedures & Triggers.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Views store saved SELECT queries (zero extra storage) and protect sensitive columns
+- CTAS creates physical snapshot tables; #Temp tables clean up when your session closes
+- Stored Procedures automate repeatable multi-step workflows with variables & TRY/CATCH
+- Use Triggers sparingly for lightweight audit trails, avoiding heavy cascade logic
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:11 Core Concept & Mental Model
+03:45 Step-by-Step Syntax & Execution
+05:35 Row-by-Row Visual Trace
+07:15 Engine Internals & Edge Cases
+08:31 Real-World Business Workflow
+10:00 Common Mistakes & Best Practices
+11:19 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+CREATE VIEW gold.vw_ActiveCustomers AS
+SELECT id, name, score FROM Customers WHERE score BETWEEN 1 AND 999999;
+CREATE PROCEDURE sp_LoadByCountry @Country VARCHAR(40) AS
+BEGIN TRY SELECT * FROM Customers WHERE country = @Country; END TRY
+BEGIN CATCH THROW; END CATCH;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

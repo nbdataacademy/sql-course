@@ -1,0 +1,61 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 2 focuses on SQL Environment Setup & Loading Practice Databases.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Installing a local SQL engine gives you unlimited free practice without cloud billing
+- Always separate the Database Server (storage engine) from the Client Tool (pgAdmin 4 / SSMS)
+- Run COUNT(*) checks immediately after loading tables to prove zero rows were dropped
+- Practice Tables Loaded: Customers (50), Orders (100), Products (35), Employees (20)
+- Install PostgreSQL 16 with pgAdmin 4 included on default port 5432 and save your postgres superuser password
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:57 Core Concept & Mental Model
+03:26 Step-by-Step Syntax & Execution
+04:50 Row-by-Row Visual Trace
+06:05 Live Hands-On Lab — Installing PostgreSQL, Navigating pgAdmin & Executing Setup Scripts
+07:58 Engine Internals & Edge Cases
+09:14 Real-World Business Workflow
+10:17 Common Mistakes & Best Practices
+11:29 Chapter Recap & Next Steps
+
+Complete Practice Database DDL & DML Scripts (pgAdmin 4 · PostgreSQL 16):
+-- 1. Create Database (run once, then open Query Tool inside mydatabase)
+CREATE DATABASE mydatabase;
+
+-- 2. Table Creation Statements (DDL — All 4 Playlist Tables)
+CREATE TABLE IF NOT EXISTS customers (customer_id INT PRIMARY KEY, first_name VARCHAR(50), last_name VARCHAR(50), country VARCHAR(50), score INT, email VARCHAR(120), signup_date DATE);
+CREATE TABLE IF NOT EXISTS products (product_id INT PRIMARY KEY, product VARCHAR(80), category VARCHAR(40), brand VARCHAR(40), price NUMERIC(10,2), cost NUMERIC(10,2), stock_qty INT);
+CREATE TABLE IF NOT EXISTS employees (employee_id INT PRIMARY KEY, first_name VARCHAR(50), last_name VARCHAR(50), department VARCHAR(40), role VARCHAR(60), manager_id INT, salary NUMERIC(10,2), hire_date DATE);
+CREATE TABLE IF NOT EXISTS orders (order_id INT PRIMARY KEY, customer_id INT, product_id INT, employee_id INT, order_date DATE, status VARCHAR(25), quantity INT, sales NUMERIC(10,2));
+
+-- 3. Sample Insert Statements (DML — Starter Rows for All 4 Tables; full 205-row .sql script available via NB Data Academy)
+INSERT INTO customers (customer_id, first_name, last_name, country, score, email, signup_date) VALUES
+(1, 'Maria', 'Muller', 'Germany', 350, 'maria.muller@retailhub.de', '2024-01-14'),
+(2, 'John', 'Carter', 'USA', 900, 'john.carter@cloudmail.com', '2024-02-03'),
+(3, 'Georg', 'Davies', 'UK', 750, 'georg.davies@britshop.co.uk', '2024-02-19');
+INSERT INTO products (product_id, product, category, brand, price, cost, stock_qty) VALUES
+(101, 'Insulated Water Bottle', 'Accessories', 'HydroPeak', 15.00, 7.00, 240),
+(102, 'All-Terrain Bike Tire', 'Accessories', 'TrailGrip', 28.00, 14.00, 145),
+(103, 'Merino Wool Socks', 'Clothing', 'NordicStep', 20.00, 8.00, 310);
+INSERT INTO employees (employee_id, first_name, last_name, department, role, manager_id, salary, hire_date) VALUES
+(1, 'Nagendra', 'Lakavathu', 'Executive', 'VP Data Engineering', NULL, 145000.00, '2020-01-15'),
+(2, 'Frank', 'Miller', 'Marketing', 'Marketing Analyst', 6, 55000.00, '2023-04-10'),
+(3, 'Mary', 'Johnson', 'Marketing', 'Growth Lead', 6, 75000.00, '2022-02-18');
+INSERT INTO orders (order_id, customer_id, product_id, employee_id, order_date, status, quantity, sales) VALUES
+(1001, 1, 101, 5, '2026-01-11', 'Delivered', 2, 30.00),
+(1002, 2, 107, 16, '2026-01-18', 'Delivered', 1, 129.00),
+(1003, 3, 110, 17, '2026-01-24', 'Delivered', 1, 199.00);
+
+-- 4. Verification Queries Used in This Video
+SELECT 'customers' AS tbl, COUNT(*) AS rows FROM customers UNION ALL SELECT 'orders', COUNT(*) FROM orders UNION ALL SELECT 'products', COUNT(*) FROM products UNION ALL SELECT 'employees', COUNT(*) FROM employees;
+SELECT customer_id, first_name, country, score FROM customers ORDER BY customer_id ASC LIMIT 10;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 10 focuses on Comparison & Logical Operators (AND, OR, NOT & Precedence).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- SQL evaluates comparison operators row-by-row to TRUE, FALSE, or UNKNOWN
+- AND has higher precedence than OR, so always group OR clauses in parentheses
+- Use != or != for inequality, and verify inclusive ( at least ) vs exclusive () bounds
+- Keep filter conditions readable and one rule per line
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:56 Core Concept & Mental Model
+03:28 Step-by-Step Syntax & Execution
+05:11 Row-by-Row Visual Trace
+06:36 Engine Internals & Edge Cases
+07:52 Real-World Business Workflow
+09:12 Common Mistakes & Best Practices
+10:30 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT id, country, amount
+FROM Orders
+WHERE (country = 'USA' OR country = 'UK')
+  AND amount BETWEEN 100 AND 999999
+  AND NOT vip = 1;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

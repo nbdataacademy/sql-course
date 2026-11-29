@@ -1,0 +1,36 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 1 introduces What Is SQL, Databases & Career Paths (From Absolute Zero) completely from scratch.
+We combine intuitive visual whiteboard explanations with real-world hands-on practice step by step.
+
+What you will learn in this chapter:
+- SQL (Structured Query Language) queries billions of rows cleanly where spreadsheets freeze
+- RDBMS engines organize data into linked tables with Primary and Foreign Keys
+- Every SQL statement belongs to DQL, DDL, DML, DCL, or TCL
+- Core SQL skills transfer seamlessly across SQL Server, PostgreSQL, MySQL, and Snowflake
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:57 Core Concept & Mental Model
+03:35 Step-by-Step Syntax & Execution
+05:30 Row-by-Row Visual Trace
+06:59 Engine Internals & Edge Cases
+08:15 Real-World Business Workflow
+09:43 Common Mistakes & Best Practices
+11:03 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+CREATE TABLE Demo (id INT PRIMARY KEY); -- DDL Structure
+INSERT INTO Demo VALUES (1);            -- DML Rows
+SELECT name, score FROM Customers       -- DQL Read
+WHERE score BETWEEN 501 AND 999999;                      -- TCL: COMMIT/ROLLBACK;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

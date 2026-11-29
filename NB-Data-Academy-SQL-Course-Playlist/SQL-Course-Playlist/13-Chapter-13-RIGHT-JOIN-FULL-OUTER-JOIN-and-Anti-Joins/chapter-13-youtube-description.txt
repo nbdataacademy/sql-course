@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 13 focuses on RIGHT JOIN, FULL OUTER JOIN & Anti Joins.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- FULL OUTER JOIN reveals discrepancies and unmatched keys across both datasets
+- LEFT Anti Join finds left rows with zero matches on the right (WHERE right.key IS NULL)
+- RIGHT Anti Join catches orphaned child records missing a valid parent key
+- Prefer LEFT JOIN over RIGHT JOIN so queries read consistently top-to-bottom
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:01 Core Concept & Mental Model
+03:41 Step-by-Step Syntax & Execution
+05:28 Row-by-Row Visual Trace
+06:54 Engine Internals & Edge Cases
+08:10 Real-World Business Workflow
+09:33 Common Mistakes & Best Practices
+10:50 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+-- Find customers with ZERO orders (Left Anti Join):
+SELECT c.id, c.name
+FROM Customers AS c
+LEFT JOIN Orders AS o ON c.id = o.cust_id
+WHERE o.cust_id IS NULL;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

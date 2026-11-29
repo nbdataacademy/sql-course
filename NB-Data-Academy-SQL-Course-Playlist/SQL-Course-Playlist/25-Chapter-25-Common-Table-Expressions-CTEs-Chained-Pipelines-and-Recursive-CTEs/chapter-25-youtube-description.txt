@@ -1,0 +1,40 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 25 focuses on Common Table Expressions (CTEs), Chained Pipelines & Recursive CTEs.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- CTEs replace nested subqueries with clean top-to-bottom pipeline readability
+- Multiple CTEs chain effortlessly, each building on previous named blocks
+- CTEs are the cleanest way to filter ROW_NUMBER() / DENSE_RANK() results
+- Recursive CTEs generate date calendars and traverse employee-manager trees in pure SQL
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:11 Core Concept & Mental Model
+03:46 Step-by-Step Syntax & Execution
+05:40 Row-by-Row Visual Trace
+07:15 Engine Internals & Edge Cases
+08:31 Real-World Business Workflow
+10:03 Common Mistakes & Best Practices
+11:21 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+WITH CustTotals AS (
+  SELECT cust_id, SUM(sales) AS total_sales
+  FROM Orders GROUP BY cust_id
+), RankedCust AS (
+  SELECT *, DENSE_RANK() OVER (ORDER BY total_sales DESC) AS rnk
+  FROM CustTotals
+)
+SELECT * FROM RankedCust WHERE rnk BETWEEN 0 AND 2;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 17 focuses on Numeric, Date/Time Functions & Safe Type Conversion.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- ROUND, CEILING, FLOOR, and ABS keep financial calculations exact and predictable
+- DATEDIFF and DATEADD handle leap years and month lengths automatically
+- DATETRUNC(month, order_date) buckets timestamps cleanly for time-series charts
+- Explicit CAST / TRY_CAST prevents runtime crashes on dirty imported strings
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:57 Core Concept & Mental Model
+03:28 Step-by-Step Syntax & Execution
+05:11 Row-by-Row Visual Trace
+06:38 Engine Internals & Edge Cases
+07:53 Real-World Business Workflow
+09:13 Common Mistakes & Best Practices
+10:27 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT order_id,
+  ROUND(price, 2) AS net_price,
+  DATEDIFF(day, order_date, ship_date) AS ship_days,
+  DATEADD(day, 30, order_date) AS return_deadline
+FROM Orders;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

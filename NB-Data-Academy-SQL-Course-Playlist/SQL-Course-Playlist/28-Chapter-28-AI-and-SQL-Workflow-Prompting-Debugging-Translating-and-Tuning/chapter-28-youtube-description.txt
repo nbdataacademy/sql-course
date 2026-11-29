@@ -1,0 +1,27 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 28 focuses on AI & SQL Workflow: Prompting, Debugging, Translating & Tuning.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Exact schemas + dialect + constraints produce dramatically cleaner AI SQL
+- AI excels at explaining unfamiliar SQL, decoding error logs, and translating dialects
+- Generate synthetic edge-case INSERT scripts with AI to test NULL and tie handling
+- You remain the architect: verify row counts and logic on sample rows every time
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:21 Core Concept & Mental Model
+03:59 Step-by-Step Syntax & Execution
+05:56 Row-by-Row Visual Trace
+07:45 Engine Internals & Edge Cases
+09:01 Real-World Business Workflow
+10:33 Common Mistakes & Best Practices
+11:53 Chapter Recap & Next Steps
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

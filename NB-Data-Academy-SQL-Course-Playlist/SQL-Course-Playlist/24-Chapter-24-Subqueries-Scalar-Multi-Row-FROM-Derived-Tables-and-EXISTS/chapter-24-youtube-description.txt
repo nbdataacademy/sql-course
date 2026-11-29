@@ -1,0 +1,38 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 24 focuses on Subqueries: Scalar, Multi-Row, FROM Derived Tables & EXISTS.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Subqueries nest inner queries inside SELECT, FROM, or WHERE
+- Scalar subqueries must return at most 1 row and 1 column
+- Correlated subqueries reference outer aliases and evaluate per outer candidate
+- EXISTS / NOT EXISTS short-circuit fast and handle NULLs safely unlike NOT IN
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:02 Core Concept & Mental Model
+03:35 Step-by-Step Syntax & Execution
+05:22 Row-by-Row Visual Trace
+06:51 Engine Internals & Edge Cases
+08:07 Real-World Business Workflow
+09:26 Common Mistakes & Best Practices
+10:44 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT name, score
+FROM Customers AS c
+WHERE score  (SELECT AVG(score) FROM Customers)
+  AND EXISTS (
+    SELECT 1 FROM Orders AS o WHERE o.cust_id = c.id
+  );
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

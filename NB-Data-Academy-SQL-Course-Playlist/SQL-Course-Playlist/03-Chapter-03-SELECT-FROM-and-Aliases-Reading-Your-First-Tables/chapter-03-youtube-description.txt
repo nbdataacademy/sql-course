@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 3 focuses on SELECT, FROM & Aliases: Reading Your First Tables.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- FROM defines the exact database.schema.table source for every query
+- SELECT controls which columns and calculated values appear in your result
+- AS aliases rename output columns cleanly without altering stored table schemas
+- Naming explicit columns makes queries faster, clearer, and safer than SELECT *
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:04 Core Concept & Mental Model
+03:34 Step-by-Step Syntax & Execution
+05:12 Row-by-Row Visual Trace
+06:47 Engine Internals & Edge Cases
+08:02 Real-World Business Workflow
+09:17 Common Mistakes & Best Practices
+10:32 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT
+  c.first_name AS customer_name,
+  c.country,
+  c.score AS loyalty_points
+FROM sales.Customers AS c;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

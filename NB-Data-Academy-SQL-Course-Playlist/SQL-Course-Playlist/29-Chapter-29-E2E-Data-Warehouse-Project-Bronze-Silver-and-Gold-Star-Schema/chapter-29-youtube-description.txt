@@ -1,0 +1,38 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 29 focuses on E2E Data Warehouse Project: Bronze, Silver & Gold Star Schema.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Medallion architecture isolates raw CSV volatility from clean BI Star Schemas
+- Silver transformations combine TRIM, CASE normalization, and ROW_NUMBER dedup
+- Gold views connect surrogate dimension keys cleanly to fact_sales
+- Automated SQL validation scripts verify zero duplicate PKs or orphan FKs
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:17 Core Concept & Mental Model
+03:56 Step-by-Step Syntax & Execution
+05:57 Row-by-Row Visual Trace
+07:37 Engine Internals & Edge Cases
+08:54 Real-World Business Workflow
+10:23 Common Mistakes & Best Practices
+11:41 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+CREATE VIEW gold.fact_sales AS
+SELECT s.order_num, p.product_key, c.customer_key,
+  s.order_date, s.sales_amount, s.quantity
+FROM silver.crm_sales_details AS s
+LEFT JOIN gold.dim_products AS p ON s.prd_key = p.product_number
+LEFT JOIN gold.dim_customers AS c ON s.cust_id = c.customer_id;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,847 @@
+{
+  "brand": "NB Data Academy",
+  "website": "https://nbdataacademy.com",
+  "track": "sql-mastery",
+  "playlistName": "Complete Beginner SQL Course",
+  "platform": "PostgreSQL 16 / pgAdmin 4 · mydatabase",
+  "generatedAt": "2026-11-28T15:19:11.242Z",
+  "databaseSetupScript": "_Database-Setup/00_mydatabase_complete_ddl_dml_205_rows.sql",
+  "totalChapters": 31,
+  "chapters": [
+    {
+      "topicId": "sql-00",
+      "chapterNumber": 0,
+      "phase": "Video 0 · Playlist Overview",
+      "level": "Beginner",
+      "title": "SQL Course Tree Overview & 30-Chapter Roadmap (~30 Hours)",
+      "coreConcepts": "Complete 30-hour SQL roadmap walkthrough from #1 Introduction, SELECT, DDL/DML & Filtering to #5 Joins, #6 Row Functions, #7 Window Functions, #8 Advanced SQL, #9 Optimization & AI, and #10 End-to-End SQL Projects.",
+      "estimatedMinutes": 12,
+      "folder": "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours",
+      "notesFile": "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/chapter-00-notes.md",
+      "youtubeDescriptionFile": "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/chapter-00-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/chapter-00-all-scenes.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-01-Playlist-Overview-and-Complete-30-Chapter-Roadmap.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-02-Stage-1-1-Introduction-and-2-Query-Data-SELECT.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-03-Stage-2-3-DDL-and-DML-Mastery-and-4-Filtering-Data.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-04-Stage-3-5-Combining-Data-Chapters-12-15.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-05-Stage-4-6-Row-Level-Functions-and-7-Aggregations.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-06-Stage-5-8-Advanced-SQL-Techniques-and-9-Performance.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-07-How-Every-Chapter-Is-Structured-Theory-and-Practice.excalidraw",
+        "00-Video-00-SQL-Course-Tree-Overview-and-30-Chapter-Roadmap-30-Hours/excalidraw/scene-08-Playlist-Roadmap-Recap-and-Starting-Chapter-1.excalidraw"
+      ],
+      "scripts": [],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-01",
+      "chapterNumber": 1,
+      "phase": "#1 Introduction",
+      "level": "Beginner",
+      "title": "What Is SQL, Databases & Career Paths (From Absolute Zero)",
+      "coreConcepts": "Zero-knowledge start: tables, rows, columns, DBMS/RDBMS vs. NoSQL, all 5 SQL command families (DQL, DDL, DML, DCL, TCL), and daily SQL workflows across Analytics & Data Engineering.",
+      "estimatedMinutes": 60,
+      "folder": "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero",
+      "notesFile": "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/chapter-01-notes.md",
+      "youtubeDescriptionFile": "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/chapter-01-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/chapter-01-all-scenes.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "01-Chapter-01-What-Is-SQL-Databases-and-Career-Paths-From-Absolute-Zero/scripts/chapter-01-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-02",
+      "chapterNumber": 2,
+      "phase": "#1 Introduction",
+      "level": "Beginner",
+      "title": "SQL Environment Setup & Loading Practice Databases",
+      "coreConcepts": "Step-by-step installation of SQL Server/SSMS and PostgreSQL/pgAdmin, importing the practice database (Customers, Orders, Products, Employees), inspecting schemas, and running your first query.",
+      "estimatedMinutes": 60,
+      "folder": "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases",
+      "notesFile": "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/chapter-02-notes.md",
+      "youtubeDescriptionFile": "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/chapter-02-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/chapter-02-all-scenes.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-05-Live-Hands-On-Lab-Installing-PostgreSQL-Navigating.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-06-Engine-Internals-and-Edge-Cases.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-07-Real-World-Business-Workflow.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-08-Common-Mistakes-and-Best-Practices.excalidraw",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/excalidraw/scene-09-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/scripts/01_mydatabase_complete_ddl_dml_205_rows.sql",
+        "02-Chapter-02-SQL-Environment-Setup-and-Loading-Practice-Databases/scripts/02_chapter-02-verification-queries.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-03",
+      "chapterNumber": 3,
+      "phase": "#2 Query Data (SELECT)",
+      "level": "Beginner",
+      "title": "SELECT, FROM & Aliases: Reading Your First Tables",
+      "coreConcepts": "Retrieving all or specific columns, locating schema tables via FROM, renaming columns and tables with AS aliases, static values, comments, and clean beginner query formatting.",
+      "estimatedMinutes": 60,
+      "folder": "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables",
+      "notesFile": "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/chapter-03-notes.md",
+      "youtubeDescriptionFile": "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/chapter-03-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/chapter-03-all-scenes.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "03-Chapter-03-SELECT-FROM-and-Aliases-Reading-Your-First-Tables/scripts/chapter-03-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-04",
+      "chapterNumber": 4,
+      "phase": "#2 Query Data (SELECT)",
+      "level": "Beginner",
+      "title": "WHERE & ORDER BY: Filtering and Sorting Results",
+      "coreConcepts": "Row-by-row filtering on Customers & Orders using equality and thresholds, ascending/descending ORDER BY, nested multi-column sorting, and handling NULL sort placement.",
+      "estimatedMinutes": 60,
+      "folder": "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results",
+      "notesFile": "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/chapter-04-notes.md",
+      "youtubeDescriptionFile": "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/chapter-04-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/chapter-04-all-scenes.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "04-Chapter-04-WHERE-and-ORDER-BY-Filtering-and-Sorting-Results/scripts/chapter-04-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-05",
+      "chapterNumber": 5,
+      "phase": "#2 Query Data (SELECT)",
+      "level": "Beginner",
+      "title": "GROUP BY, HAVING, DISTINCT & TOP / LIMIT",
+      "coreConcepts": "Bucketing rows into country/category summaries with GROUP BY, filtering groups with HAVING vs. WHERE, removing duplicates with DISTINCT, and Top-N pagination with TOP / LIMIT / OFFSET.",
+      "estimatedMinutes": 60,
+      "folder": "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT",
+      "notesFile": "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/chapter-05-notes.md",
+      "youtubeDescriptionFile": "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/chapter-05-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/chapter-05-all-scenes.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "05-Chapter-05-GROUP-BY-HAVING-DISTINCT-and-TOP-LIMIT/scripts/chapter-05-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-06",
+      "chapterNumber": 6,
+      "phase": "#2 Query Data (SELECT)",
+      "level": "Beginner",
+      "title": "SQL Coding Order vs. Execution Order + Practice Lab",
+      "coreConcepts": "Tracing why we write SELECT first while SQL executes FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> DISTINCT -> ORDER BY -> TOP, followed by 10 hands-on beginner lab queries.",
+      "estimatedMinutes": 60,
+      "folder": "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab",
+      "notesFile": "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/chapter-06-notes.md",
+      "youtubeDescriptionFile": "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/chapter-06-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/chapter-06-all-scenes.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "06-Chapter-06-SQL-Coding-Order-vs-Execution-Order-and-Practice-Lab/scripts/chapter-06-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-07",
+      "chapterNumber": 7,
+      "phase": "#3 DDL & DML Mastery",
+      "level": "Beginner",
+      "title": "DDL Data Types, CREATE TABLE & Constraints",
+      "coreConcepts": "Understanding INT, VARCHAR, DECIMAL, DATE, and BOOLEAN storage types, and building production tables with PRIMARY KEY, NOT NULL, UNIQUE, DEFAULT, and CHECK constraints.",
+      "estimatedMinutes": 60,
+      "folder": "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints",
+      "notesFile": "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/chapter-07-notes.md",
+      "youtubeDescriptionFile": "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/chapter-07-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/chapter-07-all-scenes.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "07-Chapter-07-DDL-Data-Types-CREATE-TABLE-and-Constraints/scripts/chapter-07-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-08",
+      "chapterNumber": 8,
+      "phase": "#3 DDL & DML Mastery",
+      "level": "Beginner",
+      "title": "ALTER, DROP, TRUNCATE vs. DELETE: Evolving & Cleaning Tables",
+      "coreConcepts": "Evolving schemas safely using ALTER TABLE ADD/MODIFY/DROP COLUMN, and exact differences between DROP TABLE, TRUNCATE TABLE, and row-by-row DELETE.",
+      "estimatedMinutes": 60,
+      "folder": "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables",
+      "notesFile": "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/chapter-08-notes.md",
+      "youtubeDescriptionFile": "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/chapter-08-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/chapter-08-all-scenes.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "08-Chapter-08-ALTER-DROP-TRUNCATE-vs-DELETE-Evolving-and-Cleaning-Tables/scripts/chapter-08-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-09",
+      "chapterNumber": 9,
+      "phase": "#3 DDL & DML Mastery",
+      "level": "Beginner",
+      "title": "DML Mastery: INSERT, UPDATE, DELETE & Safe Transactions",
+      "coreConcepts": "Single/multi-row INSERT, INSERT INTO SELECT, targeted UPDATE/DELETE with WHERE, previewing targets safely, and protecting changes inside BEGIN, COMMIT, and ROLLBACK transactions.",
+      "estimatedMinutes": 60,
+      "folder": "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions",
+      "notesFile": "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/chapter-09-notes.md",
+      "youtubeDescriptionFile": "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/chapter-09-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/chapter-09-all-scenes.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "09-Chapter-09-DML-Mastery-INSERT-UPDATE-DELETE-and-Safe-Transactions/scripts/chapter-09-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-10",
+      "chapterNumber": 10,
+      "phase": "#4 Filtering Data",
+      "level": "Beginner",
+      "title": "Comparison & Logical Operators (AND, OR, NOT & Precedence)",
+      "coreConcepts": "Exact equality (=, !=, <>), boundary comparisons (>, <, >=, <=) across prices and dates, visual truth tables, and using parentheses to avoid OR precedence bugs.",
+      "estimatedMinutes": 60,
+      "folder": "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence",
+      "notesFile": "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/chapter-10-notes.md",
+      "youtubeDescriptionFile": "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/chapter-10-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/chapter-10-all-scenes.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "10-Chapter-10-Comparison-and-Logical-Operators-AND-OR-NOT-and-Precedence/scripts/chapter-10-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-11",
+      "chapterNumber": 11,
+      "phase": "#4 Filtering Data",
+      "level": "Beginner",
+      "title": "Range, List & Pattern Filters (BETWEEN, IN, NOT IN & LIKE)",
+      "coreConcepts": "Inclusive number/date ranges with BETWEEN, clean IN lists, avoiding the famous NOT IN + NULL trap, and text wildcard pattern matching (% and _) with LIKE.",
+      "estimatedMinutes": 60,
+      "folder": "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE",
+      "notesFile": "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/chapter-11-notes.md",
+      "youtubeDescriptionFile": "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/chapter-11-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/chapter-11-all-scenes.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "11-Chapter-11-Range-List-and-Pattern-Filters-BETWEEN-IN-NOT-IN-and-LIKE/scripts/chapter-11-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-12",
+      "chapterNumber": 12,
+      "phase": "#5 Combining Data",
+      "level": "Beginner",
+      "title": "Keys, Relationships, INNER JOIN & LEFT JOIN",
+      "coreConcepts": "Why data lives across separate tables, connecting Primary & Foreign Keys, Venn diagram intuition, INNER JOIN matches, and preserving every left row with LEFT JOIN.",
+      "estimatedMinutes": 60,
+      "folder": "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN",
+      "notesFile": "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/chapter-12-notes.md",
+      "youtubeDescriptionFile": "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/chapter-12-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/chapter-12-all-scenes.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "12-Chapter-12-Keys-Relationships-INNER-JOIN-and-LEFT-JOIN/scripts/chapter-12-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-13",
+      "chapterNumber": 13,
+      "phase": "#5 Combining Data",
+      "level": "Beginner",
+      "title": "RIGHT JOIN, FULL OUTER JOIN & Anti Joins",
+      "coreConcepts": "Keeping unmatched rows from both tables with RIGHT/FULL JOIN, spotting orphaned orders, and finding missing or never-sold records cleanly with LEFT & RIGHT Anti Joins.",
+      "estimatedMinutes": 60,
+      "folder": "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins",
+      "notesFile": "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/chapter-13-notes.md",
+      "youtubeDescriptionFile": "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/chapter-13-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/chapter-13-all-scenes.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "13-Chapter-13-RIGHT-JOIN-FULL-OUTER-JOIN-and-Anti-Joins/scripts/chapter-13-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-14",
+      "chapterNumber": 14,
+      "phase": "#5 Combining Data",
+      "level": "Beginner",
+      "title": "CROSS JOIN, SELF JOIN & Multi-Table Joins (3+ Tables)",
+      "coreConcepts": "Generating all-pair combinations with CROSS JOIN, building employee-manager hierarchies with SELF JOIN, and joining Orders, Customers, Products, and Employees without row explosion.",
+      "estimatedMinutes": 60,
+      "folder": "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables",
+      "notesFile": "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/chapter-14-notes.md",
+      "youtubeDescriptionFile": "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/chapter-14-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/chapter-14-all-scenes.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "14-Chapter-14-CROSS-JOIN-SELF-JOIN-and-Multi-Table-Joins-3-and-Tables/scripts/chapter-14-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-15",
+      "chapterNumber": 15,
+      "phase": "#5 Combining Data",
+      "level": "Beginner",
+      "title": "SET Operators (UNION, UNION ALL, EXCEPT, INTERSECT) & Join Lab",
+      "coreConcepts": "Stacking query rows vertically with UNION vs. UNION ALL, finding overlaps and differences with INTERSECT/EXCEPT, Joins vs. SET decision matrix, and storefront lab.",
+      "estimatedMinutes": 60,
+      "folder": "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab",
+      "notesFile": "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/chapter-15-notes.md",
+      "youtubeDescriptionFile": "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/chapter-15-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/chapter-15-all-scenes.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "15-Chapter-15-SET-Operators-UNION-UNION-ALL-EXCEPT-INTERSECT-and-Join-Lab/scripts/chapter-15-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-16",
+      "chapterNumber": 16,
+      "phase": "#6 Row-Level Functions",
+      "level": "Beginner",
+      "title": "String Functions: CONCAT, UPPER, LOWER, TRIM, SUBSTRING & REPLACE",
+      "coreConcepts": "Standardizing messy text casing, stripping invisible whitespace with TRIM/LEN, slicing SKUs with LEFT/RIGHT/SUBSTRING, and nesting REPLACE + CHARINDEX.",
+      "estimatedMinutes": 60,
+      "folder": "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE",
+      "notesFile": "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/chapter-16-notes.md",
+      "youtubeDescriptionFile": "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/chapter-16-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/chapter-16-all-scenes.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "16-Chapter-16-String-Functions-CONCAT-UPPER-LOWER-TRIM-SUBSTRING-and-REPLACE/scripts/chapter-16-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-17",
+      "chapterNumber": 17,
+      "phase": "#6 Row-Level Functions",
+      "level": "Beginner",
+      "title": "Numeric, Date/Time Functions & Safe Type Conversion",
+      "coreConcepts": "Currency rounding (ROUND, CEILING, FLOOR, ABS), extracting date parts, computing intervals with DATEDIFF/DATEADD/EOMONTH/DATETRUNC, and casting safely with CAST & CONVERT.",
+      "estimatedMinutes": 60,
+      "folder": "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion",
+      "notesFile": "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/chapter-17-notes.md",
+      "youtubeDescriptionFile": "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/chapter-17-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/chapter-17-all-scenes.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "17-Chapter-17-Numeric-Date-Time-Functions-and-Safe-Type-Conversion/scripts/chapter-17-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-18",
+      "chapterNumber": 18,
+      "phase": "#6 Row-Level Functions",
+      "level": "Beginner",
+      "title": "NULL Mastery: Three-Valued Logic, IS NULL, COALESCE & NULLIF",
+      "coreConcepts": "Why NULL is not zero or blank, why NULL = NULL evaluates to UNKNOWN, replacing missing values cleanly with COALESCE/ISNULL, and preventing divide-by-zero crashes with NULLIF.",
+      "estimatedMinutes": 60,
+      "folder": "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF",
+      "notesFile": "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/chapter-18-notes.md",
+      "youtubeDescriptionFile": "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/chapter-18-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/chapter-18-all-scenes.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "18-Chapter-18-NULL-Mastery-Three-Valued-Logic-IS-NULL-COALESCE-and-NULLIF/scripts/chapter-18-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-19",
+      "chapterNumber": 19,
+      "phase": "#6 Row-Level Functions",
+      "level": "Beginner",
+      "title": "CASE WHEN Statements: Conditional Columns, Buckets & Flags",
+      "coreConcepts": "Writing IF-THEN-ELSE business classification logic inside SQL using CASE WHEN to build High/Medium/Low order tiers, dynamic flags, and conditional KPI sums.",
+      "estimatedMinutes": 60,
+      "folder": "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags",
+      "notesFile": "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/chapter-19-notes.md",
+      "youtubeDescriptionFile": "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/chapter-19-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/chapter-19-all-scenes.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "19-Chapter-19-CASE-WHEN-Statements-Conditional-Columns-Buckets-and-Flags/scripts/chapter-19-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-20",
+      "chapterNumber": 20,
+      "phase": "#7 Aggregations & Window Functions",
+      "level": "Beginner",
+      "title": "Aggregate Functions: COUNT, SUM, AVG, MIN, MAX & NULL Rules",
+      "coreConcepts": "Exact difference between COUNT(*), COUNT(col), and COUNT(DISTINCT col), how AVG skips NULLs, and building clean multi-metric country and product summaries.",
+      "estimatedMinutes": 60,
+      "folder": "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules",
+      "notesFile": "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/chapter-20-notes.md",
+      "youtubeDescriptionFile": "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/chapter-20-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/chapter-20-all-scenes.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "20-Chapter-20-Aggregate-Functions-COUNT-SUM-AVG-MIN-MAX-and-NULL-Rules/scripts/chapter-20-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-21",
+      "chapterNumber": 21,
+      "phase": "#7 Aggregations & Window Functions",
+      "level": "Intermediate",
+      "title": "Window Functions Core: OVER(), PARTITION BY & Frame Clauses",
+      "coreConcepts": "Why GROUP BY collapses rows while OVER() keeps every row intact, splitting independent windows with PARTITION BY, and sliding ROWS BETWEEN window frames.",
+      "estimatedMinutes": 60,
+      "folder": "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses",
+      "notesFile": "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/chapter-21-notes.md",
+      "youtubeDescriptionFile": "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/chapter-21-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/chapter-21-all-scenes.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "21-Chapter-21-Window-Functions-Core-OVER-PARTITION-BY-and-Frame-Clauses/scripts/chapter-21-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-22",
+      "chapterNumber": 22,
+      "phase": "#7 Aggregations & Window Functions",
+      "level": "Intermediate",
+      "title": "Window Aggregates & Ranking (Running Totals, ROW_NUMBER, RANK, DENSE_RANK)",
+      "coreConcepts": "Cumulative revenue totals, moving averages, % share of total, tie-handling across ROW_NUMBER/RANK/DENSE_RANK, NTILE quartiles, and Top-N per group deduplication.",
+      "estimatedMinutes": 60,
+      "folder": "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE",
+      "notesFile": "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/chapter-22-notes.md",
+      "youtubeDescriptionFile": "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/chapter-22-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/chapter-22-all-scenes.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "22-Chapter-22-Window-Aggregates-and-Ranking-Running-Totals-ROW-NUMBER-RANK-DENSE/scripts/chapter-22-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-23",
+      "chapterNumber": 23,
+      "phase": "#7 Aggregations & Window Functions",
+      "level": "Intermediate",
+      "title": "Window Value Functions (LAG, LEAD, FIRST_VALUE, LAST_VALUE) & Lab",
+      "coreConcepts": "Computing MoM revenue growth and repeat-order gaps with LAG/LEAD, reading partition boundaries with FIRST_VALUE/LAST_VALUE, and solving analytics interview problems.",
+      "estimatedMinutes": 60,
+      "folder": "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab",
+      "notesFile": "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/chapter-23-notes.md",
+      "youtubeDescriptionFile": "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/chapter-23-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/chapter-23-all-scenes.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "23-Chapter-23-Window-Value-Functions-LAG-LEAD-FIRST-VALUE-LAST-VALUE-and-Lab/scripts/chapter-23-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-24",
+      "chapterNumber": 24,
+      "phase": "#8 Advanced SQL Techniques",
+      "level": "Intermediate",
+      "title": "Subqueries: Scalar, Multi-Row, FROM Derived Tables & EXISTS",
+      "coreConcepts": "Nesting scalar comparisons in WHERE/SELECT, building virtual derived tables in FROM, tracing correlated subqueries, and why EXISTS is safer and faster than IN.",
+      "estimatedMinutes": 60,
+      "folder": "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS",
+      "notesFile": "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/chapter-24-notes.md",
+      "youtubeDescriptionFile": "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/chapter-24-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/chapter-24-all-scenes.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "24-Chapter-24-Subqueries-Scalar-Multi-Row-FROM-Derived-Tables-and-EXISTS/scripts/chapter-24-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-25",
+      "chapterNumber": 25,
+      "phase": "#8 Advanced SQL Techniques",
+      "level": "Intermediate",
+      "title": "Common Table Expressions (CTEs), Chained Pipelines & Recursive CTEs",
+      "coreConcepts": "Replacing nested subqueries with readable WITH blocks, chaining multi-step CTE pipelines, filtering window rankings, and writing recursive org hierarchies & date series.",
+      "estimatedMinutes": 60,
+      "folder": "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs",
+      "notesFile": "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/chapter-25-notes.md",
+      "youtubeDescriptionFile": "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/chapter-25-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/chapter-25-all-scenes.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "25-Chapter-25-Common-Table-Expressions-CTEs-Chained-Pipelines-and-Recursive-CTEs/scripts/chapter-25-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-26",
+      "chapterNumber": 26,
+      "phase": "#8 Advanced SQL Techniques",
+      "level": "Intermediate",
+      "title": "Views, CTAS, Temp Tables, Stored Procedures & Triggers",
+      "coreConcepts": "Reusable virtual Views, CTAS snapshots vs. #Temp staging tables, parameterized Stored Procedures with IF/TRY-CATCH error handling, and automated audit Triggers.",
+      "estimatedMinutes": 60,
+      "folder": "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers",
+      "notesFile": "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/chapter-26-notes.md",
+      "youtubeDescriptionFile": "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/chapter-26-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/chapter-26-all-scenes.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "26-Chapter-26-Views-CTAS-Temp-Tables-Stored-Procedures-and-Triggers/scripts/chapter-26-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-27",
+      "chapterNumber": 27,
+      "phase": "#9 Performance & AI With SQL",
+      "level": "Advanced",
+      "title": "Storage Pages, Indexes, Execution Plans, Partitions & SARGable Tuning",
+      "coreConcepts": "Inside 8KB data pages, Table Scan vs. Index Seek, Clustered/Non-Clustered/Covering indexes, reading execution plans, table partitioning, and writing SARGable WHERE filters.",
+      "estimatedMinutes": 60,
+      "folder": "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning",
+      "notesFile": "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/chapter-27-notes.md",
+      "youtubeDescriptionFile": "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/chapter-27-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/chapter-27-all-scenes.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "27-Chapter-27-Storage-Pages-Indexes-Execution-Plans-Partitions-and-SARGable-Tuning/scripts/chapter-27-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-28",
+      "chapterNumber": 28,
+      "phase": "#9 Performance & AI With SQL",
+      "level": "Advanced",
+      "title": "AI & SQL Workflow: Prompting, Debugging, Translating & Tuning",
+      "coreConcepts": "Providing schemas to generate accurate SQL, explaining legacy code line by line, decoding errors, catching silent logic bugs, dialect translation, test data, and index advice.",
+      "estimatedMinutes": 60,
+      "folder": "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning",
+      "notesFile": "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/chapter-28-notes.md",
+      "youtubeDescriptionFile": "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/chapter-28-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/chapter-28-all-scenes.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "28-Chapter-28-AI-and-SQL-Workflow-Prompting-Debugging-Translating-and-Tuning/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-29",
+      "chapterNumber": 29,
+      "phase": "#10 End-to-End SQL Projects",
+      "level": "Advanced",
+      "title": "E2E Data Warehouse Project: Bronze, Silver & Gold Star Schema",
+      "coreConcepts": "Designing a real SQL Data Warehouse from CRM & ERP CSVs: Bronze bulk ingestion procedures, Silver standardization & deduplication, Gold Star Schema views & data quality checks.",
+      "estimatedMinutes": 60,
+      "folder": "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema",
+      "notesFile": "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/chapter-29-notes.md",
+      "youtubeDescriptionFile": "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/chapter-29-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/chapter-29-all-scenes.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "29-Chapter-29-E2E-Data-Warehouse-Project-Bronze-Silver-and-Gold-Star-Schema/scripts/chapter-29-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "sql-30",
+      "chapterNumber": 30,
+      "phase": "#10 End-to-End SQL Projects",
+      "level": "Advanced",
+      "title": "E2E Exploratory & Advanced Analytics Project + Portfolio Capstone",
+      "coreConcepts": "Full EDA profiling, YoY cumulative trends, part-to-whole % shares, VIP customer segmentation, gold report views, GitHub portfolio packaging, and interview readiness.",
+      "estimatedMinutes": 60,
+      "folder": "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio",
+      "notesFile": "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/chapter-30-notes.md",
+      "youtubeDescriptionFile": "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/chapter-30-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/chapter-30-all-scenes.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "30-Chapter-30-E2E-Exploratory-and-Advanced-Analytics-Project-and-Portfolio/scripts/chapter-30-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    }
+  ]
+}

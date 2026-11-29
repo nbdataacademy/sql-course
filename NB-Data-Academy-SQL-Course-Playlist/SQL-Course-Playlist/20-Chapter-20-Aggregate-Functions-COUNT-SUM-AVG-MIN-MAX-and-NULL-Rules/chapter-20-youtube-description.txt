@@ -1,0 +1,38 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 20 focuses on Aggregate Functions: COUNT, SUM, AVG, MIN, MAX & NULL Rules.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- COUNT(*) counts rows; COUNT(column) counts non-NULL values in that column
+- SUM, AVG, MIN, and MAX automatically ignore NULL entries
+- COUNT(DISTINCT id) prevents double-counting after one-to-many joins
+- Pair aggregates with GROUP BY to summarize metrics cleanly per dimension
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:01 Core Concept & Mental Model
+03:31 Step-by-Step Syntax & Execution
+05:12 Row-by-Row Visual Trace
+06:42 Engine Internals & Edge Cases
+07:59 Real-World Business Workflow
+09:17 Common Mistakes & Best Practices
+10:32 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+SELECT country,
+  COUNT(*) AS total_rows,
+  COUNT(score) AS scored_rows,
+  AVG(COALESCE(score, 0)) AS avg_all
+FROM Customers
+GROUP BY country;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

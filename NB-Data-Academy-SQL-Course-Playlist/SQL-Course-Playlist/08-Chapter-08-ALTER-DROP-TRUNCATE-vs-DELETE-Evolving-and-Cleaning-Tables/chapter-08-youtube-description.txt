@@ -1,0 +1,35 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 8 focuses on ALTER, DROP, TRUNCATE vs. DELETE: Evolving & Cleaning Tables.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- ALTER TABLE modifies live table structure without wiping existing rows
+- DELETE supports WHERE and logs each deleted row; TRUNCATE clears all rows fast
+- DROP TABLE removes both rows and table structure permanently
+- Always double-check environment and table name before TRUNCATE or DROP
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:09 Core Concept & Mental Model
+03:42 Step-by-Step Syntax & Execution
+05:25 Row-by-Row Visual Trace
+06:59 Engine Internals & Edge Cases
+08:15 Real-World Business Workflow
+09:35 Common Mistakes & Best Practices
+10:55 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+ALTER TABLE CustomersClean ADD tier VARCHAR(20);
+TRUNCATE TABLE StagingTemp; -- Empties rows, keeps table
+DROP TABLE OldBackup;       -- Removes table + data;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,37 @@
+In our Complete Beginner SQL Course playlist on NB Data Academy, Chapter 9 focuses on DML Mastery: INSERT, UPDATE, DELETE & Safe Transactions.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- INSERT INTO ... SELECT copies filtered rows cleanly from one table to another
+- Every UPDATE and DELETE should be tested with a matching SELECT WHERE first
+- Transactions (BEGIN, COMMIT, ROLLBACK) give you an undo safety net for DML edits
+- Consider soft-delete flags (is_active = 0) when historical audit trails matter
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:59 Core Concept & Mental Model
+03:32 Step-by-Step Syntax & Execution
+05:21 Row-by-Row Visual Trace
+06:51 Engine Internals & Edge Cases
+08:07 Real-World Business Workflow
+09:32 Common Mistakes & Best Practices
+10:50 Chapter Recap & Next Steps
+
+SQL Scripts Used in This Video (pgAdmin 4 · mydatabase):
+-- Need the practice database & tables (customers, orders, products, employees)?
+-- Run the Database DDL & INSERT script from Chapter 2 (SQL Environment Setup & Loading Practice Databases).
+
+BEGIN TRANSACTION;
+  INSERT INTO Customers VALUES (3, 'Sara', 820);
+  UPDATE Customers SET score = 450 WHERE id = 1;
+  DELETE FROM Customers WHERE id = 99;
+COMMIT; -- Or ROLLBACK if row count looks wrong!;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)
